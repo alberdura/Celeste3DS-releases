@@ -29,12 +29,12 @@
 > I don't recommend anyone to experience Celeste for the first time through this port. It's more of a way for people who already love the game to enjoy it on a different platform. Celeste is one of my favourite games, and the 3DS is my favourite console. I simply wanted to bring the two together.
 
 ### Highlights
-- **Complete Story + B-Sides:** Prologue + Chapters 1–8 (A-Side & B-Side remixes), Assist Mode, 3 Save Slots, and live **English / Español** support.
-- **Sharp Hybrid Rendering:** Pixel-exact **320×180 (60 FPS)** gameplay scaled cleanly to **400×240** (`GPU_NEAREST`), with native **400×240 / 320×240** UI, portraits, and bottom-screen map/stats.
-- **On-Console Asset Compiler:** No PC conversion scripts needed — copy `Content/` once and the 3DS compiles everything natively with file-by-file **Safe Resume**.
+- **Complete Story + B-Sides + Epilogue:** Prologue + Chapters 1–8 (A-Side & B-Side remixes) + playable **Epilogue**, remappable controls, Assist Mode, 3 Save Slots, and live **English / Español** support.
+- **Sharp Hybrid Rendering:** Pixel-exact **320×180 (60 FPS)** gameplay scaled cleanly to **400×240** (`GPU_NEAREST`), with redesigned rounded menus, portraits, and bottom-screen map/stats.
+- **On-Console Asset Compiler:** No PC conversion scripts needed — copy `Content/` and the 3DS compiles everything natively with file-by-file **Safe Resume** and **smart partial cache updates**.
 
 ### Installation (3 Steps)
-1. **Download and install** `v1.1` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Download and install** `v1.5` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copy `Celeste3DS.3dsx` to `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (HOME Menu):** Install `Celeste3DS.cia` with **FBI**.
 2. **Copy your PC `Content/` folder** from your legal copy of *Celeste* onto your SD card at:
@@ -48,7 +48,8 @@
 
 *(Tip: Make sure `sdmc:/3ds/dspfirm.cdc` exists on your SD card for NDSP sound and music, and keep ~250 MB free alongside `Content/`.)*
 
-> **Updating:** You do **not** need to redo the whole setup or recompile the cache when updating. Just replace `Celeste3DS.3dsx` on your SD card (or install the new `Celeste3DS.cia` over the old one via FBI)—your existing `cache/` and save files will be kept intact.
+> **Updating to v1.5 (Important):** Because v1.5 adds new maps (Epilogue), sprites, postcards, end-of-chapter art, and level fixes, **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) again** for a quick partial cache update.
+> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the new partial cache system, the 3DS will only recompile the updated maps, graphics, and dialogs (**~1 minute**) and will completely **skip audio decoding**. Your save files migrate automatically, and you can safely delete `Content/` again once it finishes.
 
 ### Controls
 | Nintendo 3DS | Action |
@@ -68,12 +69,12 @@
 > No recomiendo a nadie jugar a Celeste por primera vez a través de este port. Es más bien una forma de que quienes ya aman el juego puedan disfrutarlo en una plataforma diferente. Celeste es uno de mis juegos favoritos y la 3DS es mi consola favorita; simplemente quería unir ambas cosas.
 
 ### Características
-- **Historia completa + Caras B:** Prólogo + Capítulos 1–8 (Caras A y B), Modo Asistencia, 3 ranuras de guardado e interfaz/diálogos **bilingües (Español / English)**.
-- **Renderizado Híbrido Nítido:** Juego exacto a **320×180 (60 FPS)** escalado con `GPU_NEAREST` a **400×240**, con textos, retratos, menús y diario táctil en resolución nativa.
-- **Compilador Nativo en 3DS:** Sin scripts externos de PC — copia `Content/` una vez y tu 3DS compila todos los recursos con **reanudación segura** archivo por archivo.
+- **Historia completa + Caras B + Epílogo:** Prólogo + Capítulos 1–8 (Caras A y B) + **Epílogo** jugable, controles remapeables, Modo Asistencia, 3 ranuras de guardado e interfaz/diálogos **bilingües (Español / English)**.
+- **Renderizado Híbrido Nítido:** Juego exacto a **320×180 (60 FPS)** escalado con `GPU_NEAREST` a **400×240**, con menús redondeados rediseñados, retratos y diario táctil en resolución nativa.
+- **Compilador Nativo en 3DS:** Sin scripts externos de PC — tu 3DS compila los recursos con **reanudación segura** archivo por archivo y **actualizaciones parciales inteligentes**.
 
 ### Instalación en 3 Pasos
-1. **Descarga e instala** la versión `v1.1` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Descarga e instala** la versión `v1.5` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copia `Celeste3DS.3dsx` en `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (Menú HOME):** Instala `Celeste3DS.cia` con **FBI**.
 2. **Copia la carpeta `Content/`** de tu copia original de *Celeste* en PC dentro de tu tarjeta SD:
@@ -87,7 +88,8 @@
 
 *(Nota: Asegúrate de tener `sdmc:/3ds/dspfirm.cdc` en la SD para escuchar música y efectos vía NDSP, y unos ~250 MB libres adicionales para la caché).*
 
-> **Al actualizar:** **No** hace falta repetir todo el proceso ni volver a compilar la caché en cada actualización. Solo tienes que sustituir `Celeste3DS.3dsx` en tu tarjeta SD (o instalar el nuevo `Celeste3DS.cia` encima con FBI); tu carpeta `cache/` y tus partidas guardadas se mantendrán intactas.
+> **Al actualizar a v1.5 (Importante):** Como la v1.5 añade mapas nuevos (Epílogo), sprites, postales, ilustraciones de fin de capítulo y correcciones de niveles, **necesitarás volver a poner temporalmente tu carpeta `Content/` de PC en la SD (`sdmc:/3ds/celeste3ds/Content/`)** para recompilar unos pocos archivos nuevos.
+> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al nuevo sistema de caché parcial, la 3DS solo recompilará los mapas, gráficos y diálogos actualizados (**~1 minuto**) y se **saltará por completo la decodificación del audio**. Tus partidas se migran solas y puedes volver a borrar `Content/` en cuanto termine.
 
 ### Controles
 | Nintendo 3DS | Acción |
