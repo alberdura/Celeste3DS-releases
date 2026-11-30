@@ -48,8 +48,8 @@
 
 *(Tip: Make sure `sdmc:/3ds/dspfirm.cdc` exists on your SD card for NDSP sound and music, and keep ~250 MB free alongside `Content/`.)*
 
-> **Updating to v1.5 (Important):** Because v1.5 adds new maps (Epilogue), sprites, postcards, end-of-chapter art, and level fixes, **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) again** for a quick partial cache update.
-> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the new partial cache system, the 3DS will only recompile the updated maps, graphics, and dialogs (**~1 minute**) and will completely **skip audio decoding**. Your save files migrate automatically, and you can safely delete `Content/` again once it finishes.
+> **Updating to v1.5 (Important):** Because v1.5 adds new maps (Epilogue), sprites, postcards, end-of-chapter art, and level fixes, **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) again** to compile the newly added files.
+> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the new partial cache system, the 3DS only recompiles the updated maps, graphics, and dialogs (**~1 minute**) and completely **skips audio decoding**. Your saves migrate automatically, and you can safely delete `Content/` again once it finishes.
 
 ### Controls
 | Nintendo 3DS | Action |
@@ -89,7 +89,7 @@
 *(Nota: Asegúrate de tener `sdmc:/3ds/dspfirm.cdc` en la SD para escuchar música y efectos vía NDSP, y unos ~250 MB libres adicionales para la caché).*
 
 > **Al actualizar a v1.5 (Importante):** Como la v1.5 añade mapas nuevos (Epílogo), sprites, postales, ilustraciones de fin de capítulo y correcciones de niveles, **necesitarás volver a poner temporalmente tu carpeta `Content/` de PC en la SD (`sdmc:/3ds/celeste3ds/Content/`)** para recompilar unos pocos archivos nuevos.
-> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al nuevo sistema de caché parcial, la 3DS solo recompilará los mapas, gráficos y diálogos actualizados (**~1 minuto**) y se **saltará por completo la decodificación del audio**. Tus partidas se migran solas y puedes volver a borrar `Content/` en cuanto termine.
+> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al nuevo sistema de caché parcial, la 3DS solo recompila los mapas, gráficos y diálogos actualizados (**~1 minuto**) y se **salta por completo la decodificación del audio**. Tus partidas se migran solas y puedes volver a borrar `Content/` en cuanto termine.
 
 ### Controles
 | Nintendo 3DS | Acción |
