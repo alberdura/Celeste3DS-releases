@@ -34,9 +34,9 @@
 - **On-Console Asset Compiler:** No PC conversion scripts needed — copy `Content/` and the 3DS compiles everything natively with file-by-file **Safe Resume** and **smart partial cache updates**.
 
 ### Installation (3 Steps)
-1. **Download and install** `v1.5` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Download and install** `v1.5.1` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copy `Celeste3DS.3dsx` to `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
-   - **`.cia` (HOME Menu):** Install `Celeste3DS.cia` with **FBI**.
+   - **`.cia` (HOME Menu):** Install `Celeste3DS.cia` with **FBI** (or scan the FBI QR code on the release page).
 2. **Copy your PC `Content/` folder** from your legal copy of *Celeste* onto your SD card at:
    ```text
    sdmc:/3ds/celeste3ds/Content/
@@ -48,8 +48,8 @@
 
 *(Tip: Make sure `sdmc:/3ds/dspfirm.cdc` exists on your SD card for NDSP sound and music, and keep ~250 MB free alongside `Content/`.)*
 
-> **Updating to v1.5 (Important):** Because v1.5 adds new maps (Epilogue), sprites, postcards, end-of-chapter art, and level fixes, **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) again** to compile the newly added files.
-> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the new partial cache system, the 3DS only recompiles the updated maps, graphics, and dialogs (**~1 minute**) and completely **skips audio decoding**. Your saves migrate automatically, and you can safely delete `Content/` again once it finishes.
+> **Updating to v1.5.1 (Important):** Because v1.5.1 updates maps and dialogs (plus new v1.5 Epilogue/art if coming from earlier builds), **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) temporarily** to refresh the updated files.
+> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the partial cache system, the 3DS only recompiles the updated files (**~20 seconds from v1.5** — graphics and all 68 audio files are skipped, or ~1 minute from v1.1) and never touches audio decoding. Your saves stay intact, and you can safely delete `Content/` again once it finishes.
 
 ### Controls
 | Nintendo 3DS | Action |
@@ -74,9 +74,9 @@
 - **Compilador Nativo en 3DS:** Sin scripts externos de PC — tu 3DS compila los recursos con **reanudación segura** archivo por archivo y **actualizaciones parciales inteligentes**.
 
 ### Instalación en 3 Pasos
-1. **Descarga e instala** la versión `v1.5` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Descarga e instala** la versión `v1.5.1` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copia `Celeste3DS.3dsx` en `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
-   - **`.cia` (Menú HOME):** Instala `Celeste3DS.cia` con **FBI**.
+   - **`.cia` (Menú HOME):** Instala `Celeste3DS.cia` con **FBI** (o escanea el código QR en la página de la release).
 2. **Copia la carpeta `Content/`** de tu copia original de *Celeste* en PC dentro de tu tarjeta SD:
    ```text
    sdmc:/3ds/celeste3ds/Content/
@@ -88,8 +88,8 @@
 
 *(Nota: Asegúrate de tener `sdmc:/3ds/dspfirm.cdc` en la SD para escuchar música y efectos vía NDSP, y unos ~250 MB libres adicionales para la caché).*
 
-> **Al actualizar a v1.5 (Importante):** Como la v1.5 añade mapas nuevos (Epílogo), sprites, postales, ilustraciones de fin de capítulo y correcciones de niveles, **necesitarás volver a poner temporalmente tu carpeta `Content/` de PC en la SD (`sdmc:/3ds/celeste3ds/Content/`)** para recompilar unos pocos archivos nuevos.
-> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al nuevo sistema de caché parcial, la 3DS solo recompila los mapas, gráficos y diálogos actualizados (**~1 minuto**) y se **salta por completo la decodificación del audio**. Tus partidas se migran solas y puedes volver a borrar `Content/` en cuanto termine.
+> **Al actualizar a v1.5.1 (Importante):** Como la v1.5.1 actualiza mapas y diálogos (además de los extras de v1.5 si vienes de versiones anteriores), **necesitarás poner temporalmente tu carpeta `Content/` de PC en la SD (`sdmc:/3ds/celeste3ds/Content/`)** para actualizar los archivos modificados.
+> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al sistema de caché parcial, la 3DS solo recompila lo actualizado (**~20 segundos desde v1.5** — los gráficos y los 68 audios se omiten por completo, o ~1 minuto desde v1.1). Tus partidas se conservan y puedes volver a borrar `Content/` en cuanto termine.
 
 ### Controles
 | Nintendo 3DS | Acción |
