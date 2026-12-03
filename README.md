@@ -30,11 +30,12 @@
 
 ### Highlights
 - **Complete Story + B-Sides + Epilogue:** Prologue + Chapters 1–8 (A-Side & B-Side remixes) + playable **Epilogue**, remappable controls, Assist Mode, 3 Save Slots, and live **English / Español** support.
+- **Custom & Community Maps:** Play local `.c3map` and `.bin` custom levels directly from `sdmc:/3ds/celeste3ds/custom_maps/`, or browse and download community maps straight to your 3DS from the **[Community Maps Catalog](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 - **Sharp Hybrid Rendering:** Pixel-exact **320×180 (60 FPS)** gameplay scaled cleanly to **400×240** (`GPU_NEAREST`), with redesigned rounded menus, portraits, and bottom-screen map/stats.
 - **On-Console Asset Compiler:** No PC conversion scripts needed — copy `Content/` and the 3DS compiles everything natively with file-by-file **Safe Resume** and **smart partial cache updates**.
 
 ### Installation (3 Steps)
-1. **Download and install** `v1.5.1` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Download and install** `v1.5.2` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copy `Celeste3DS.3dsx` to `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (HOME Menu):** Install `Celeste3DS.cia` with **FBI** (or scan the FBI QR code on the release page).
 2. **Copy your PC `Content/` folder** from your legal copy of *Celeste* onto your SD card at:
@@ -48,8 +49,13 @@
 
 *(Tip: Make sure `sdmc:/3ds/dspfirm.cdc` exists on your SD card for NDSP sound and music, and keep ~250 MB free alongside `Content/`.)*
 
-> **Updating to v1.5.1 (Important):** Because v1.5.1 updates maps and dialogs (plus new v1.5 Epilogue/art if coming from earlier builds), **you will need your PC `Content/` folder on your SD card (`sdmc:/3ds/celeste3ds/Content/`) temporarily** to refresh the updated files.
-> **Do NOT delete your existing `cache/` folder or save files!** Thanks to the partial cache system, the 3DS only recompiles the updated files (**~20 seconds from v1.5** — graphics and all 68 audio files are skipped, or ~1 minute from v1.1) and never touches audio decoding. Your saves stay intact, and you can safely delete `Content/` again once it finishes.
+> **Updating from v1.5.1:** No cache rebuild is needed — simply replace `Celeste3DS.3dsx` or install the new `.cia` and play!
+> **Updating from v1.5 or older:** Place your PC `Content/` folder temporarily in `sdmc:/3ds/celeste3ds/Content/` (without deleting `cache/` or your saves) to run the quick partial cache update; all 68 audio files are skipped automatically.
+
+### Custom & Community Maps
+- Select **Custom Maps** in the main menu to play custom levels in an isolated session (your story progress and save slots are never modified).
+- **Local SD Maps:** Place `.c3map` or `.bin` files in `sdmc:/3ds/celeste3ds/custom_maps/` (press `L/R` to select chapter theme `1–8`, `.bin` maps are compiled and cached automatically).
+- **Community Tab:** Switch to the **Community** tab right inside the 3DS menu to browse and download maps from **[Celeste3DS-CommunityMaps](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 
 ### Controls
 | Nintendo 3DS | Action |
@@ -70,11 +76,12 @@
 
 ### Características
 - **Historia completa + Caras B + Epílogo:** Prólogo + Capítulos 1–8 (Caras A y B) + **Epílogo** jugable, controles remapeables, Modo Asistencia, 3 ranuras de guardado e interfaz/diálogos **bilingües (Español / English)**.
+- **Mapas Custom y Comunidad:** Juega niveles personalizados `.c3map` y `.bin` desde `sdmc:/3ds/celeste3ds/custom_maps/`, o explora y descarga mapas directamente en tu 3DS desde el **[Catálogo de Comunidad](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 - **Renderizado Híbrido Nítido:** Juego exacto a **320×180 (60 FPS)** escalado con `GPU_NEAREST` a **400×240**, con menús redondeados rediseñados, retratos y diario táctil en resolución nativa.
 - **Compilador Nativo en 3DS:** Sin scripts externos de PC — tu 3DS compila los recursos con **reanudación segura** archivo por archivo y **actualizaciones parciales inteligentes**.
 
 ### Instalación en 3 Pasos
-1. **Descarga e instala** la versión `v1.5.1` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Descarga e instala** la versión `v1.5.2` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copia `Celeste3DS.3dsx` en `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (Menú HOME):** Instala `Celeste3DS.cia` con **FBI** (o escanea el código QR en la página de la release).
 2. **Copia la carpeta `Content/`** de tu copia original de *Celeste* en PC dentro de tu tarjeta SD:
@@ -88,8 +95,13 @@
 
 *(Nota: Asegúrate de tener `sdmc:/3ds/dspfirm.cdc` en la SD para escuchar música y efectos vía NDSP, y unos ~250 MB libres adicionales para la caché).*
 
-> **Al actualizar a v1.5.1 (Importante):** Como la v1.5.1 actualiza mapas y diálogos (además de los extras de v1.5 si vienes de versiones anteriores), **necesitarás poner temporalmente tu carpeta `Content/` de PC en la SD (`sdmc:/3ds/celeste3ds/Content/`)** para actualizar los archivos modificados.
-> **¡NO borres tu carpeta `cache/` ni tus partidas guardadas!** Gracias al sistema de caché parcial, la 3DS solo recompila lo actualizado (**~20 segundos desde v1.5** — los gráficos y los 68 audios se omiten por completo, o ~1 minuto desde v1.1). Tus partidas se conservan y puedes volver a borrar `Content/` en cuanto termine.
+> **Al actualizar desde v1.5.1:** No hace falta recompilar caché — solo sustituye `Celeste3DS.3dsx` o instala el nuevo `.cia`.
+> **Si vienes de v1.5 o anterior:** Pon temporalmente tu carpeta `Content/` en `sdmc:/3ds/celeste3ds/Content/` (sin borrar `cache/` ni tus partidas) para ejecutar la actualización parcial rápida; los 68 audios se omiten por completo.
+
+### Mapas Custom y Comunidad
+- Selecciona **Mapas Custom** en el menú principal para jugar niveles personalizados en una sesión aislada (tus partidas oficiales nunca se modifican).
+- **Mapas locales en SD:** Copia archivos `.c3map` o `.bin` en `sdmc:/3ds/celeste3ds/custom_maps/` (pulsa `L/R` para elegir tema de capítulo `1–8`; los `.bin` se compilan y cachean automáticamente).
+- **Pestaña Comunidad:** Cambia a la pestaña **Comunidad** dentro del menú de la 3DS para explorar y descargar mapas desde **[Celeste3DS-CommunityMaps](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 
 ### Controles
 | Nintendo 3DS | Acción |
