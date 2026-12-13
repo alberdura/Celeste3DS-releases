@@ -55,8 +55,9 @@
 
 ### Custom & Community Maps
 - Select **Custom Maps** in the main menu to play custom levels in an isolated session (your story progress and save slots are never modified).
+- **Web Map Editor (online, no install):** [https://alberdura.github.io/Celeste3DS-MapEditor/](https://alberdura.github.io/Celeste3DS-MapEditor/) — design levels right in your browser (using your own legal `Content/` folder), export `.c3map` / `.bin`, or publish `.zip` submissions directly to the community.
+- **Community Maps Catalog:** [https://alberdura.github.io/Celeste3DS-CommunityMaps/](https://alberdura.github.io/Celeste3DS-CommunityMaps/) — switch to the **Community** tab right inside the 3DS menu to browse and download maps straight to your console.
 - **Local SD Maps:** Place `.c3map` or `.bin` files in `sdmc:/3ds/celeste3ds/custom_maps/` (press `L/R` to select chapter theme `1–8`, `.bin` maps are compiled and cached automatically).
-- **Community Tab:** Switch to the **Community** tab right inside the 3DS menu to browse and download maps from **[Celeste3DS-CommunityMaps](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 
 ### Controls
 | Nintendo 3DS | Action |
@@ -102,8 +103,9 @@
 
 ### Mapas Custom y Comunidad
 - Selecciona **Mapas Custom** en el menú principal para jugar niveles personalizados en una sesión aislada (tus partidas oficiales nunca se modifican).
+- **Editor Web de Mapas (online, sin instalar nada):** [https://alberdura.github.io/Celeste3DS-MapEditor/](https://alberdura.github.io/Celeste3DS-MapEditor/) — diseña niveles desde tu navegador (cargando tu carpeta legal `Content/`), exporta en `.c3map` / `.bin` o publica paquetes `.zip` directamente en la comunidad.
+- **Catálogo de Mapas Comunitarios:** [https://alberdura.github.io/Celeste3DS-CommunityMaps/](https://alberdura.github.io/Celeste3DS-CommunityMaps/) — cambia a la pestaña **Comunidad** dentro del menú de la 3DS para explorar y descargar mapas directamente a tu consola.
 - **Mapas locales en SD:** Copia archivos `.c3map` o `.bin` en `sdmc:/3ds/celeste3ds/custom_maps/` (pulsa `L/R` para elegir tema de capítulo `1–8`; los `.bin` se compilan y cachean automáticamente).
-- **Pestaña Comunidad:** Cambia a la pestaña **Comunidad** dentro del menú de la 3DS para explorar y descargar mapas desde **[Celeste3DS-CommunityMaps](https://alberdura.github.io/Celeste3DS-CommunityMaps/)**.
 
 ### Controles
 | Nintendo 3DS | Acción |
