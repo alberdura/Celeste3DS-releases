@@ -35,7 +35,7 @@
 - **On-Console Asset Compiler:** No PC conversion scripts needed — copy `Content/` and the 3DS compiles everything natively with file-by-file **Safe Resume** and **smart partial cache updates**.
 
 ### Installation (3 Steps)
-1. **Download and install** `v1.5.4` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Download and install** `v1.5.5` in either format from **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copy `Celeste3DS.3dsx` to `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (HOME Menu):** Install `Celeste3DS.cia` with **FBI** (or scan the FBI QR code on the release page).
 2. **Copy your PC `Content/` folder** from your legal copy of *Celeste* onto your SD card at:
@@ -49,7 +49,7 @@
 
 *(Tip: Make sure `sdmc:/3ds/dspfirm.cdc` exists on your SD card for NDSP sound and music, and keep ~250 MB free alongside `Content/`.)*
 
-> **Updating from v1.5.3:** No cache rebuild needed — simply replace `Celeste3DS.3dsx` or install the new `.cia`!
+> **Updating from v1.5.3 / v1.5.4:** No cache rebuild needed — simply replace `Celeste3DS.3dsx` or install the new `.cia`!
 > **Updating from v1.5.2 or older:** Because `v1.5.3+` includes updated maps and graphics, **place your PC `Content/` folder temporarily in `sdmc:/3ds/celeste3ds/Content/`** for a quick partial cache update (**~30 seconds**).
 > **Do NOT delete `cache/` or your save files!** All 68 audio files are skipped automatically, and you can safely delete `Content/` again once it finishes.
 
@@ -83,7 +83,7 @@
 - **Compilador Nativo en 3DS:** Sin scripts externos de PC — tu 3DS compila los recursos con **reanudación segura** archivo por archivo y **actualizaciones parciales inteligentes**.
 
 ### Instalación en 3 Pasos
-1. **Descarga e instala** la versión `v1.5.4` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
+1. **Descarga e instala** la versión `v1.5.5` en el formato que prefieras desde **[Releases](https://github.com/alberdura/Celeste3DS-releases/releases)**:
    - **`.3dsx` (Homebrew Launcher):** Copia `Celeste3DS.3dsx` en `sdmc:/3ds/celeste3ds/Celeste3DS.3dsx`.
    - **`.cia` (Menú HOME):** Instala `Celeste3DS.cia` con **FBI** (o escanea el código QR en la página de la release).
 2. **Copia la carpeta `Content/`** de tu copia original de *Celeste* en PC dentro de tu tarjeta SD:
@@ -97,7 +97,7 @@
 
 *(Nota: Asegúrate de tener `sdmc:/3ds/dspfirm.cdc` en la SD para escuchar música y efectos vía NDSP, y unos ~250 MB libres adicionales para la caché).*
 
-> **Al actualizar desde v1.5.3:** No hace falta recompilar caché — solo sustituye `Celeste3DS.3dsx` o instala el nuevo `.cia`.
+> **Al actualizar desde v1.5.3 / v1.5.4:** No hace falta recompilar caché — solo sustituye `Celeste3DS.3dsx` o instala el nuevo `.cia`.
 > **Al actualizar desde v1.5.2 o anterior:** Como la `v1.5.3+` incluye mapas y gráficos actualizados, **vuelve a poner temporalmente tu carpeta `Content/` de PC en `sdmc:/3ds/celeste3ds/Content/`** para la actualización parcial rápida (**~30 segundos**).
 > **¡NO borres `cache/` ni tus partidas!** Los 68 archivos de audio se omiten por completo y puedes volver a borrar `Content/` al terminar.
 
@@ -123,5 +123,5 @@
 ## Credits / Créditos
 - **Celeste 3DS** port by **alberdura**
 - Original *Celeste* by **Maddy Makes Games & Extremely OK Games (EXOK)**
-- Special Thanks: **gold7690** and **AccountantNo7370**
+- Special Thanks: **gold7690**, **AccountantNo7370**, and **x79pj**
 - Built with `devkitARM`, `libctru`, `citro2d`, `citro3d`, `stb_vorbis`
